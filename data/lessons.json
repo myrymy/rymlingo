@@ -1,0 +1,67 @@
+[
+  {
+    "id": "lesson-1",
+    "title": "Les Salutations",
+    "description": "Greetings and polite expressions",
+    "level": "A1",
+    "order": 1,
+    "content": "<h2>Les Salutations</h2><p>In French, greetings are very important. Here are the most common ones:</p><ul><li><strong>Bonjour</strong> — Hello / Good morning</li><li><strong>Bonsoir</strong> — Good evening</li><li><strong>Salut</strong> — Hi (informal)</li><li><strong>Au revoir</strong> — Goodbye</li><li><strong>Bonne nuit</strong> — Good night</li><li><strong>Ça va ?</strong> — How are you?</li><li><strong>Ça va bien, merci</strong> — I'm fine, thanks</li></ul><p>Remember: <em>Bonjour</em> is used until evening, then switch to <em>Bonsoir</em>.</p>",
+    "exercises": [
+      { "id": "ex1", "type": "multiple_choice", "question": "How do you say \"Hello\" in French?", "options": ["Salut", "Bonjour", "Bonsoir", "Au revoir"], "correctAnswer": "Bonjour" },
+      { "id": "ex2", "type": "multiple_choice", "question": "Which greeting is used in the evening?", "options": ["Bonjour", "Salut", "Bonsoir", "Bonne nuit"], "correctAnswer": "Bonsoir" },
+      { "id": "ex3", "type": "multiple_choice", "question": "How do you ask \"How are you?\" informally?", "options": ["Comment allez-vous ?", "Ça va ?", "Au revoir", "Merci"], "correctAnswer": "Ça va ?" }
+    ]
+  },
+  {
+    "id": "lesson-2",
+    "title": "Les Nombres",
+    "description": "Numbers from 1 to 100",
+    "level": "A1",
+    "order": 2,
+    "content": "<h2>Les Nombres</h2><p>Numbers are essential for everyday conversations.</p><h3>1–20</h3><p>un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix, onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt</p><h3>20–100</h3><p>vingt, trente, quarante, cinquante, soixante, soixante-dix, quatre-vingts, quatre-vingt-dix, cent</p><p>Note: <em>Soixante-dix</em> (70) literally means \"sixty-ten\". <em>Quatre-vingts</em> (80) means \"four-twenties\".</p>",
+    "exercises": [
+      { "id": "ex4", "type": "multiple_choice", "question": "What is \"five\" in French?", "options": ["quatre", "cinq", "six", "sept"], "correctAnswer": "cinq" },
+      { "id": "ex5", "type": "multiple_choice", "question": "What is 70 in French?", "options": ["septante", "soixante-dix", "sept cents", "soixante"], "correctAnswer": "soixante-dix" },
+      { "id": "ex6", "type": "multiple_choice", "question": "What is \"twenty\" in French?", "options": ["douze", "vingt", "trente", "quinze"], "correctAnswer": "vingt" }
+    ]
+  },
+  {
+    "id": "lesson-3",
+    "title": "Les Jours et Les Mois",
+    "description": "Days of the week and months of the year",
+    "level": "A1",
+    "order": 3,
+    "content": "<h2>Les Jours et Les Mois</h2><h3>Days</h3><ul><li><strong>Lundi</strong> — Monday</li><li><strong>Mardi</strong> — Tuesday</li><li><strong>Mercredi</strong> — Wednesday</li><li><strong>Jeudi</strong> — Thursday</li><li><strong>Vendredi</strong> — Friday</li><li><strong>Samedi</strong> — Saturday</li><li><strong>Dimanche</strong> — Sunday</li></ul><h3>Months</h3><p>janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre</p><p>Note: Days and months are <strong>not capitalized</strong> in French.</p>",
+    "exercises": [
+      { "id": "ex7", "type": "multiple_choice", "question": "What is \"Monday\" in French?", "options": ["Mardi", "Mercredi", "Lundi", "Dimanche"], "correctAnswer": "Lundi" },
+      { "id": "ex8", "type": "multiple_choice", "question": "Which month is \"juillet\"?", "options": ["June", "July", "August", "January"], "correctAnswer": "July" },
+      { "id": "ex9", "type": "multiple_choice", "question": "Are days capitalized in French?", "options": ["Always", "Never", "Only Sundays", "Sometimes"], "correctAnswer": "Never" }
+    ]
+  },
+  {
+    "id": "lesson-4",
+    "title": "Les Verbes Être et Avoir",
+    "description": "The essential verbs: to be and to have",
+    "level": "A1",
+    "order": 4,
+    "content": "<h2>Être et Avoir</h2><h3>Être (to be)</h3><ul><li>Je <strong>suis</strong></li><li>Tu <strong>es</strong></li><li>Il/Elle <strong>est</strong></li><li>Nous <strong>sommes</strong></li><li>Vous <strong>êtes</strong></li><li>Ils/Elles <strong>sont</strong></li></ul><h3>Avoir (to have)</h3><ul><li>J'<strong>ai</strong></li><li>Tu <strong>as</strong></li><li>Il/Elle <strong>a</strong></li><li>Nous <strong>avons</strong></li><li>Vous <strong>avez</strong></li><li>Ils/Elles <strong>ont</strong></li></ul><p>Example: <em>Je suis français</em> (I am French), <em>J'ai 25 ans</em> (I am 25 years old).</p>",
+    "exercises": [
+      { "id": "ex10", "type": "multiple_choice", "question": "How do you say \"I am\" in French?", "options": ["Je suis", "Je ai", "Je suis suis", "J'ai"], "correctAnswer": "Je suis" },
+      { "id": "ex11", "type": "multiple_choice", "question": "How do you say \"she has\" in French?", "options": ["Elle est", "Elle a", "Elle as", "Elle ont"], "correctAnswer": "Elle a" },
+      { "id": "ex12", "type": "multiple_choice", "question": "Nous _____ (to be)", "options": ["sommes", "sont", "avez", "es"], "correctAnswer": "sommes" }
+    ]
+  },
+  {
+    "id": "lesson-5",
+    "title": "La Famille",
+    "description": "Family members vocabulary",
+    "level": "A1",
+    "order": 5,
+    "content": "<h2>La Famille</h2><ul><li><strong>le père</strong> — father</li><li><strong>la mère</strong> — mother</li><li><strong>le frère</strong> — brother</li><li><strong>la sœur</strong> — sister</li><li><strong>le fils</strong> — son</li><li><strong>la fille</strong> — daughter</li><li><strong>le grand-père</strong> — grandfather</li><li><strong>la grand-mère</strong> — grandmother</li><li><strong>l'oncle</strong> — uncle</li><li><strong>la tante</strong> — aunt</li></ul><p>Example: <em>Ma sœur s'appelle Marie.</em> (My sister is called Marie.)</p>",
+    "exercises": [
+      { "id": "ex13", "type": "multiple_choice", "question": "What is \"mother\" in French?", "options": ["le père", "la mère", "la sœur", "la tante"], "correctAnswer": "la mère" },
+      { "id": "ex14", "type": "multiple_choice", "question": "What is \"brother\" in French?", "options": ["le frère", "la sœur", "le fils", "l'oncle"], "correctAnswer": "le frère" },
+      { "id": "ex15", "type": "multiple_choice", "question": "How do you say \"grandmother\"?", "options": ["le grand-père", "la grand-mère", "la tante", "la cousine"], "correctAnswer": "la grand-mère" }
+    ]
+  }
+]
