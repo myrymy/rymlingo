@@ -10,7 +10,7 @@ const DB = {
       ])
     }
     if (!DB.get('rym_lessons')) {
-      fetch('/data/lessons.json').then(r => r.json()).then(d => DB.set('rym_lessons', d))
+      fetch('data/lessons.json').then(r => r.json()).then(d => DB.set('rym_lessons', d))
     }
     if (!DB.get('rym_progress')) DB.set('rym_progress', [])
     if (!DB.get('rym_words')) DB.set('rym_words', [])
